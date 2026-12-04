@@ -1,3 +1,5 @@
+<img width="1906" height="1027" alt="2026-12-03_17-46" src="https://github.com/user-attachments/assets/8242a66a-6896-4760-b2bd-6af07dd49db2" />
+
 # EggPlot .RS
 
 A native desktop application written in Rust for controlling **EiBotBoard (EBB)**-based spherical and egg plotters (such as the EggBot). Built with `egui` and `eframe`, it provides an interactive canvas to position, scale, preview, and plot multi-layer SVG artwork onto eggs and Christmas ornaments.
