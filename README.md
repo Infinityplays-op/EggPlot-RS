@@ -1,4 +1,6 @@
-<img width="1906" height="1027" alt="2026-12-03_17-46" src="https://github.com/user-attachments/assets/8242a66a-6896-4760-b2bd-6af07dd49db2" />
+<img width="1846" height="964" alt="2026-12-03_19-13" src="https://github.com/user-attachments/assets/ffdb1857-ac0c-4e3d-b681-9e15b681c1c2" />
+<img width="1203" height="817" alt="2026-12-03_19-12" src="https://github.com/user-attachments/assets/1943f707-9f63-4f11-8b40-0949ac2d43bc" />
+
 
 # EggPlot .RS
 
